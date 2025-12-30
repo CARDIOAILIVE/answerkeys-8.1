@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Answer Key: Workbook 8.1 - FFR-CT & Procedural Planning</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary-blue: #2C5F7D; --light-blue: #52B5E5; --success-green: #2C5F2D; --warning-yellow: #FFC107; --page-bg: #F8F9FA; --text-dark: #212529; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: var(--text-dark); background: var(--page-bg); }
+        .header { background: linear-gradient(135deg, var(--light-blue), var(--primary-blue)); color: white; padding: 40px 20px; text-align: center; }
+        .header h1 { font-size: 2.2rem; margin-bottom: 10px; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+        .answer-section { background: white; padding: 30px; border-radius: 12px; margin: 30px 0; box-shadow: 0 2px 10px rgba(0,0,0,0.08); border-left: 5px solid var(--primary-blue); }
+        .exercise-title { font-size: 1.8rem; color: var(--primary-blue); margin-bottom: 20px; border-bottom: 3px solid var(--light-blue); padding-bottom: 10px; }
+        .question { font-size: 1.1rem; font-weight: 600; color: var(--primary-blue); margin: 20px 0 10px 0; }
+        .answer { background: #E8F5E9; padding: 20px; border-radius: 8px; margin: 10px 0 20px 0; border-left: 4px solid var(--success-green); }
+        .calculation { background: #FFF9E6; padding: 15px; border-radius: 6px; margin: 10px 0; font-family: 'Courier New', monospace; }
+        .clinical-pearl { background: #E3F2FD; padding: 15px; border-radius: 6px; margin: 10px 0; border-left: 4px solid var(--light-blue); }
+        .correct-choice { background: #C8E6C9; padding: 10px; border-radius: 6px; margin: 5px 0; font-weight: 600; }
+        ul, ol { margin-left: 25px; line-height: 1.8; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { padding: 12px; border: 1px solid #DDD; text-align: left; }
+        th { background: var(--primary-blue); color: white; }
+        .footer { background: var(--primary-blue); color: white; padding: 30px 20px; text-align: center; margin-top: 60px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>📋 Answer Key: Workbook 8.1</h1>
+        <p style="font-size: 1.2rem; margin-top: 10px;">FFR-CT & Procedural Planning</p>
+        <p style="margin-top: 10px; opacity: 0.9;">Module 2: Clinical Applications | Week 8</p>
+    </div>
+
+    <div class="container">
+        <div class="answer-section">
+            <h2 class="exercise-title">Exercise 1: Virtual Stenting Simulation</h2>
+            
+            <div class="question">Question 1.1: Analyze the predicted FFR improvement from virtual stenting.</div>
+            <div class="answer">
+                <strong>Virtual Stenting Analysis:</strong>
+                <table>
+                    <tr><th>Measure</th><th>Pre-Stent</th><th>Post-Stent (Predicted)</th><th>Change</th></tr>
+                    <tr><td><strong>FFR</strong></td><td>0.68</td><td>0.89</td><td>+0.21 (31% improvement)</td></tr>
+                    <tr><td><strong>Pressure Drop</strong></td><td>32 mmHg</td><td>11 mmHg</td><td>-21 mmHg (66% reduction)</td></tr>
+                    <tr style="background: #E8F5E9;"><td><strong>Result</strong></td><td>Significant</td><td>Non-significant</td><td>Successful revascularization predicted</td></tr>
+                </table>
+                <p><strong>Clinical Interpretation:</strong></p>
+                <ul>
+                    <li><strong>FFR improvement 0.68→0.89:</strong> Crosses threshold from significant (≤0.80) to non-significant (>0.80)</li>
+                    <li><strong>Target achieved:</strong> Post-PCI FFR >0.85 associated with best outcomes</li>
+                    <li><strong>Pressure drop reduction 66%:</strong> Near-complete relief of flow limitation</li>
+                    <li><strong>Residual gradient 11 mmHg:</strong> Minimal, acceptable residual</li>
+                </ul>
+                <div class="clinical-pearl">
+                    <strong>💡 Post-PCI FFR Targets:</strong> TARGET-FFR and FLOWER-MI trials show post-PCI FFR >0.90 associated with better outcomes than 0.80-0.89. Aim for FFR >0.85-0.90 when feasible.
+                </div>
+            </div>
+
+            <div class="question">Question 1.2: What stent length and diameter does the AI recommend?</div>
+            <div class="correct-choice">✅ AI Recommendation: 28mm length × 3.0mm diameter drug-eluting stent</div>
+            <div class="answer">
+                <strong>Stent Sizing Rationale:</strong>
+                <p><strong>Length Selection (28mm):</strong></p>
+                <ul>
+                    <li><strong>Lesion length:</strong> 24mm on CT angiography</li>
+                    <li><strong>Coverage margin:</strong> +2mm proximal and +2mm distal (healthy vessel coverage)</li>
+                    <li><strong>Calculation:</strong> 24mm + 4mm margin = 28mm</li>
+                    <li><strong>Principle:</strong> Avoid geographic miss (uncovered disease edges)</li>
+                </ul>
+                <p><strong>Diameter Selection (3.0mm):</strong></p>
+                <ul>
+                    <li><strong>Reference vessel diameter (RVD):</strong> 3.1mm on CT</li>
+                    <li><strong>Standard practice:</strong> Stent diameter = RVD (1:1 sizing)</li>
+                    <li><strong>Rationale:</strong> 
+                        <ul>
+                            <li>Avoid oversizing (dissection, perforation risk)</li>
+                            <li>Avoid undersizing (inadequate scaffold, higher restenosis)</li>
+                            <li>Modern DES platforms allow 1:1 sizing safely</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p><strong>Advantages of AI-Based Sizing:</strong></p>
+                <table>
+                    <tr><th>Parameter</th><th>Traditional (Visual)</th><th>AI-Based (CT)</th></tr>
+                    <tr><td><strong>RVD Measurement</strong></td><td>2D angiography, foreshortening errors</td><td>3D CT, true vessel dimensions</td></tr>
+                    <tr><td><strong>Length Assessment</strong></td><td>Visual estimate, often underestimates</td><td>Precise 3D measurement along centerline</td></tr>
+                    <tr><td><strong>Vessel Tapering</strong></td><td>Not well assessed</td><td>Accounts for proximal-distal differences</td></tr>
+                    <tr><td><strong>Geographic Miss</strong></td><td>10-15% incidence</td><td><5% with proper planning</td></tr>
+                </table>
+                <p><strong>Clinical Evidence:</strong></p>
+                <ul>
+                    <li><strong>ADAPT-DES Registry:</strong> Optimal stent expansion (100-120% of distal RVD) associated with lower MACE</li>
+                    <li><strong>Meta-analysis:</strong> AI-guided sizing reduces geographic miss by 60%</li>
+                    <li><strong>ILUMIEN IV Trial:</strong> Imaging-guided PCI (IVUS/OCT) superior to angio-guided - CT provides similar pre-procedural planning</li>
+                </ul>
+            </div>
+
+            <div class="question">Question 1.3: How confident should you be in proceeding with this lesion based on virtual simulation?</div>
+            <div class="answer">
+                <strong>Confidence Assessment:</strong>
+                <p><strong>High Confidence to Proceed - Rationale:</strong></p>
+                <ol>
+                    <li><strong>Clear Hemodynamic Significance:</strong>
+                        <ul>
+                            <li>FFR 0.68 well below threshold (not borderline)</li>
+                            <li>Anatomically 70% stenosis concordant with physiology</li>
+                            <li>No ambiguity in need for revascularization</li>
+                        </ul>
+                    </li>
+                    <li><strong>Excellent Predicted Outcome:</strong>
+                        <ul>
+                            <li>Post-stent FFR 0.89 (excellent target)</li>
+                            <li>Single discrete lesion (not diffuse disease)</li>
+                            <li>Good vessel size (3.1mm RVD)</li>
+                        </ul>
+                    </li>
+                    <li><strong>Favorable Anatomy:</strong>
+                        <ul>
+                            <li>Proximal LAD location (accessible)</li>
+                            <li>No severe calcification (per CT)</li>
+                            <li>No complex bifurcation involvement</li>
+                            <li>Straight vessel segment</li>
+                        </ul>
+                    </li>
+                    <li><strong>Clear Technical Plan:</strong>
+                        <ul>
+                            <li>Stent size well-defined (28mm × 3.0mm)</li>
+                            <li>Single-stent strategy appropriate</li>
+                            <li>Low predicted complication risk</li>
+                        </ul>
+                    </li>
+                </ol>
+                <p><strong>Caveats (Low Confidence Scenarios - Not Present Here):</strong></p>
+                <table>
+                    <tr><th>Scenario</th><th>Concern</th><th>Impact on Confidence</th></tr>
+                    <tr><td>Borderline FFR (0.76-0.80)</td><td>Uncertain benefit</td><td>Lower confidence</td></tr>
+                    <tr><td>Diffuse disease</td><td>Post-PCI FFR may remain low</td><td>Consider alternative strategies</td></tr>
+                    <tr><td>Severe calcification</td><td>Suboptimal stent expansion predicted</td><td>Plan for rotablation/IVL</td></tr>
+                    <tr><td>Small vessel (<2.5mm)</td><td>Higher restenosis risk</td><td>Consider POBA or CABG</td></tr>
+                    <tr><td>Bifurcation involvement</td><td>Complex stenting strategy needed</td><td>Requires detailed planning</td></tr>
+                </table>
+                <p><strong>Recommended Confidence Level: HIGH (90-95%)</strong></p>
+                <ul>
+                    <li>Proceed with PCI as planned</li>
+                    <li>Verify anatomy with invasive angiography</li>
+                    <li>Confirm FFR invasively if borderline on CT (not needed here)</li>
+                    <li>Consider IVUS or OCT for optimization post-stent deployment</li>
+                    <li>Target post-PCI FFR >0.85 (likely achievable based on simulation)</li>
+                </ul>
+                <div class="clinical-pearl">
+                    <strong>💡 Virtual Planning Value:</strong> Pre-procedural planning with virtual stenting reduces procedure time by 20-30%, improves first-pass success, and optimizes stent selection. High confidence when anatomy is favorable, FFR clearly abnormal, and predicted outcome excellent.
+                </div>
+            </div>
+        </div>
+
+        <div class="answer-section">
+            <h2 class="exercise-title">Exercise 2: Multi-Vessel Disease Strategy</h2>
+            
+            <div class="question">Question 2.1: Which lesion(s) require revascularization based on FFR?</div>
+            <div class="correct-choice">✅ Revascularize: LAD (FFR 0.68) and RCA (FFR 0.76). Medical therapy: LCX (FFR 0.83).</div>
+            <div class="answer">
+                <strong>Lesion-by-Lesion Analysis:</strong>
+                <table>
+                    <tr><th>Vessel</th><th>Stenosis</th><th>FFR</th><th>Significance</th><th>Recommendation</th></tr>
+                    <tr style="background: #FFEBEE;">
+                        <td><strong>LAD</strong></td><td>70%</td><td><strong>0.68</strong></td><td><strong>Significant</strong></td><td><strong>Revascularize (Clear)</strong></td>
+                    </tr>
+                    <tr style="background: #FFF9E6;">
+                        <td><strong>RCA</strong></td><td>60%</td><td><strong>0.76</strong></td><td><strong>Borderline/Significant</strong></td><td><strong>Revascularize (Recommended)</strong></td>
+                    </tr>
+                    <tr style="background: #E8F5E9;">
+                        <td><strong>LCX</strong></td><td>55%</td><td><strong>0.83</strong></td><td><strong>Non-significant</strong></td><td><strong>Medical Therapy Only</strong></td>
+                    </tr>
+                </table>
+                <p><strong>Detailed Rationale:</strong></p>
+                <p><strong>1. LAD (FFR 0.68):</strong></p>
+                <ul>
+                    <li><strong>Clear indication:</strong> FFR <0.75 = definite significant stenosis</li>
+                    <li><strong>Clinical benefit proven:</strong> FAME, FAME 2 trials</li>
+                    <li><strong>Large territory:</strong> LAD supplies 40-50% of LV myocardium</li>
+                    <li><strong>Decision:</strong> Proceed with PCI</li>
+                </ul>
+                <p><strong>2. RCA (FFR 0.76):</strong></p>
+                <ul>
+                    <li><strong>Borderline but significant:</strong> FFR 0.76 in gray zone (0.75-0.80)</li>
+                    <li><strong>Favors intervention:</strong>
+                        <ul>
+                            <li>FAME 2: Deferred revascularization in FFR 0.75-0.80 still had 15% urgent revasc at 2 years</li>
+                            <li>If symptomatic → stronger indication</li>
+                            <li>RCA supplies 20-25% of myocardium</li>
+                        </ul>
+                    </li>
+                    <li><strong>Alternative approach:</strong> Medical therapy with close follow-up if asymptomatic and low-risk</li>
+                    <li><strong>Recommended Decision:</strong> Proceed with revascularization, especially if symptomatic or high-risk</li>
+                </ul>
+                <p><strong>3. LCX (FFR 0.83):</strong></p>
+                <ul>
+                    <li><strong>Non-significant:</strong> FFR >0.80 = no hemodynamic significance</li>
+                    <li><strong>Evidence:</strong> FAME trial - FFR >0.80 lesions deferred without adverse outcomes</li>
+                    <li><strong>55% stenosis:</strong> Visual-functional mismatch - anatomy overestimates significance</li>
+                    <li><strong>Decision:</strong> Defer revascularization, optimal medical therapy</li>
+                </ul>
+                <div class="clinical-pearl">
+                    <strong>💡 FFR-Guided Multi-Vessel PCI:</strong> FAME trial revolutionized approach - FFR-guided PCI reduces stents placed by 30%, lowers MACE, and is cost-effective. Don't stent lesions with FFR >0.80 even if they look tight angiographically.
+                </div>
+            </div>
+
+            <div class="question">Question 2.2: Plan the revascularization strategy (staging vs complete).</div>
+            <div class="answer">
+                <strong>Revascularization Strategy Decision:</strong>
+                <p><strong>Option 1: Staged PCI (Recommended)</strong></p>
+                <table>
+                    <tr><th>Stage</th><th>Timing</th><th>Intervention</th><th>Rationale</th></tr>
+                    <tr style="background: #FFF9E6;">
+                        <td><strong>Stage 1</strong></td><td>Index procedure</td><td>LAD PCI (FFR 0.68)</td><td>Most critical lesion, largest territory, clear indication</td>
+                    </tr>
+                    <tr style="background: #FFF9E6;">
+                        <td><strong>Stage 2</strong></td><td>4-6 weeks later</td><td>RCA PCI (FFR 0.76)</td><td>Allow recovery, reduce contrast/radiation, reassess after LAD treated</td>
+                    </tr>
+                    <tr style="background: #E8F5E9;">
+                        <td><strong>Ongoing</strong></td><td>-</td><td>LCX medical therapy (FFR 0.83)</td><td>No PCI indicated, optimize medications</td>
+                    </tr>
+                </table>
+                <p><strong>Advantages of Staged Approach:</strong></p>
+                <ul>
+                    <li><strong>Reduced procedural risk:</strong> Lower contrast volume, radiation exposure, procedure time</li>
+                    <li><strong>Recovery between procedures:</strong> Kidney function recovery, access site healing</li>
+                    <li><strong>Reassessment opportunity:</strong>
+                        <ul>
+                            <li>Symptoms may improve after LAD treatment alone</li>
+                            <li>RCA FFR may improve post-LAD PCI (collateral flow changes)</li>
+                            <li>If asymptomatic post-LAD, can reconsider RCA</li>
+                        </ul>
+                    </li>
+                    <li><strong>Medication adjustment:</strong> Optimize GDMT between procedures</li>
+                </ul>
+                <p><strong>Option 2: Complete Revascularization (Single Session)</strong></p>
+                <p><strong>Consider if:</strong></p>
+                <ul>
+                    <li>High-risk patient unlikely to return</li>
+                    <li>Both lesions easily accessible</li>
+                    <li>Good renal function (can tolerate higher contrast volume)</li>
+                    <li>Radial access (lower bleeding risk allows longer procedure)</li>
+                    <li>Patient preference for single procedure</li>
+                </ul>
+                <p><strong>Evidence:</strong></p>
+                <table>
+                    <tr><th>Study</th><th>Finding</th></tr>
+                    <tr><td><strong>STICH Trial</strong></td><td>Complete revasc better outcomes than incomplete (surgical context)</td></tr>
+                    <tr><td><strong>COMPLETE Trial</strong></td><td>Complete revasc in STEMI reduced MACE vs culprit-only (staged over days)</td></tr>
+                    <tr><td><strong>FFR-Guided Multi-Vessel</strong></td><td>Staged approach reduces complications, maintains benefit</td></tr>
+                </table>
+                <p><strong>Recommended Strategy for This Patient:</strong></p>
+                <ol>
+                    <li><strong>Stage 1 (Today):</strong> LAD PCI
+                        <ul>
+                            <li>28mm × 3.0mm DES as planned</li>
+                            <li>IVUS or OCT guidance recommended</li>
+                            <li>Target post-PCI FFR >0.85</li>
+                        </ul>
+                    </li>
+                    <li><strong>Post-LAD Assessment (4-6 weeks):</strong>
+                        <ul>
+                            <li>Symptom status</li>
+                            <li>Stress test if borderline symptoms</li>
+                            <li>Renal function check</li>
+                        </ul>
+                    </li>
+                    <li><strong>Stage 2 Decision:</strong>
+                        <ul>
+                            <li>If symptomatic or high-risk → RCA PCI</li>
+                            <li>If asymptomatic and stable → Consider deferring, continue OMT</li>
+                            <li>Could repeat FFR if available (some improvement expected)</li>
+                        </ul>
+                    </li>
+                    <li><strong>LCX:</strong> Medical therapy throughout, no PCI planned</li>
+                </ol>
+            </div>
+
+            <div class="question">Question 2.3: Calculate predicted angina improvement after revascularizing FFR-positive lesions.</div>
+            <div class="answer">
+                <strong>Predicted Clinical Outcomes:</strong>
+                <p><strong>Baseline Angina Severity:</strong></p>
+                <ul>
+                    <li>Assume Canadian Cardiovascular Society (CCS) Class II-III angina</li>
+                    <li>Multi-vessel disease with 2 significant lesions (LAD + RCA)</li>
+                </ul>
+                <p><strong>Expected Improvement After Complete FFR-Guided Revascularization:</strong></p>
+                <table>
+                    <tr><th>Outcome</th><th>Expected Result</th><th>Evidence</th></tr>
+                    <tr style="background: #E8F5E9;">
+                        <td><strong>Angina Relief</strong></td><td>70-85% complete or near-complete</td><td>COURAGE, FAME 2, ISCHEMIA trials</td>
+                    </tr>
+                    <tr><td><strong>CCS Class Improvement</strong></td><td>≥1 class improvement in 80%</td><td>Expected CCS II→I or CCS III→II</td></tr>
+                    <tr><td><strong>Angina Frequency</strong></td><td>50-70% reduction in episodes</td><td>ORBITA-2 placebo-controlled</td></tr>
+                    <tr><td><strong>Nitrate Use</strong></td><td>60-75% reduction</td><td>Consistent across trials</td></tr>
+                    <tr><td><strong>Quality of Life</strong></td><td>Significant improvement (SAQ score +10-15 points)</td><td>Seattle Angina Questionnaire</td></tr>
+                    <tr><td><strong>Exercise Capacity</strong></td><td>1-2 MET improvement</td><td>Functional status improves</td></tr>
+                </table>
+                <p><strong>Quantitative Prediction Model:</strong></p>
+                <div class="calculation">
+<strong>Baseline State:</strong>
+- 2 significant lesions (LAD FFR 0.68, RCA FFR 0.76)
+- Assume CCS Class II-III angina
+- Baseline angina frequency: 7 episodes/week
+
+<strong>Post-LAD PCI (80% of ischemic burden treated):</strong>
+- Expected angina reduction: 60-70%
+- Predicted frequency: 2-3 episodes/week
+- CCS Class improvement: III→II or II→I
+
+<strong>Post-RCA PCI (Complete revascularization):</strong>
+- Expected angina reduction: 75-85% total
+- Predicted frequency: 1-2 episodes/week
+- CCS Class: Likely Class I (angina with strenuous activity only)
+
+<strong>At 6 Months Post-Complete Revascularization:</strong>
+- 75% probability of CCS Class 0-I
+- 20% probability of CCS Class II
+- 5% probability of persistent CCS Class III (recurrent disease or microvascular)
+                </div>
+                <p><strong>Factors Affecting Outcome:</strong></p>
+                <table>
+                    <tr><th>Factor</th><th>Impact on Angina Relief</th></tr>
+                    <tr><td>Post-PCI FFR >0.90</td><td>Better outcomes than FFR 0.80-0.89</td></tr>
+                    <tr><td>Optimal stent expansion</td><td>Reduced restenosis, better relief</td></tr>
+                    <tr><td>Medical therapy adherence</td><td>Critical for symptom control</td></tr>
+                    <tr><td>Microvascular dysfunction</td><td>May limit benefit (5-10% of patients)</td></tr>
+                    <tr><td>Complete vs incomplete revasc</td><td>Complete → 30% better symptom control</td></tr>
+                </table>
+                <p><strong>Long-Term Expectations:</strong></p>
+                <ul>
+                    <li><strong>1 year:</strong> 80-85% freedom from angina</li>
+                    <li><strong>3 years:</strong> 70-75% freedom from angina (some restenosis)</li>
+                    <li><strong>5 years:</strong> 60-70% freedom from angina</li>
+                    <li><strong>Recurrent symptoms:</strong> Evaluate for in-stent restenosis or new lesions</li>
+                </ul>
+                <div class="clinical-pearl">
+                    <strong>💡 Realistic Expectations:</strong> FFR-guided PCI provides excellent angina relief in 70-85% of patients. However, 15-30% have persistent or recurrent symptoms due to incomplete revascularization, microvascular disease, or restenosis. Optimal medical therapy remains essential even after successful PCI.
+                </div>
+            </div>
+        </div>
+
+        <div class="answer-section">
+            <h2 class="exercise-title">Key Takeaways & Clinical Pearls</h2>
+            
+            <div class="clinical-pearl">
+                <strong>🎯 Essential Concepts:</strong>
+                <ol style="line-height: 2;">
+                    <li><strong>Virtual stenting predicts outcomes:</strong> AI simulation shows expected post-PCI FFR, guides stent sizing, improves procedural planning efficiency by 20-30%.</li>
+                    <li><strong>Post-PCI FFR targets matter:</strong> Aim for FFR >0.85-0.90 when feasible. Higher post-PCI FFR associated with better long-term outcomes.</li>
+                    <li><strong>FFR-guided multi-vessel strategy:</strong> Treat lesions with FFR ≤0.80. Defer FFR >0.80 even if angiographically significant. Consider staging for 2+ vessel PCI.</li>
+                    <li><strong>Gray zone FFR (0.75-0.80):</strong> Favor revascularization if symptomatic, large territory, or high-risk. Consider medical therapy if asymptomatic and stable.</li>
+                    <li><strong>Angina relief expected:</strong> 70-85% achieve significant improvement with FFR-guided complete revascularization. Medical therapy remains essential long-term.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <h3>Answer Key: Workbook 8.1 - FFR-CT & Procedural Planning</h3>
+        <p style="margin-top: 10px;">Module 2: Clinical Applications | Week 8</p>
+        <p style="margin-top: 15px;">📧 support@cardioailive.com | 📱 +1 (614) 967-8728</p>
+        <p style="margin-top: 30px; opacity: 0.7;">© 2024 Cardio AI Global Leadership Program</p>
+    </div>
+</body>
+</html>
